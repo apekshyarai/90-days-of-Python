@@ -1,0 +1,11 @@
+{
+    "name": "customer_churn",
+    "rows": 5000,
+    "columns": 18,
+    "features": [
+        "age",
+        "income",
+        "tenure"
+    ],
+    "cleaned": true
+}

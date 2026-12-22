@@ -1,0 +1,19 @@
+{
+    "experiment_id": 1,
+    "model": "RandomForestClassifier",
+    "parameters": {
+        "n_estimators": 200,
+        "max_depth": 10
+    },
+    "metrics": {
+        "accuracy": 0.94,
+        "precision": 0.92,
+        "recall": 0.9
+    },
+    "features": [
+        "age",
+        "income",
+        "account_age"
+    ],
+    "completed": true
+}
