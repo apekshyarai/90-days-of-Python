@@ -1,0 +1,3 @@
+model,accuracy,precision,recall
+Random Forest,0.94,0.92,0.9
+Neural Network,0.96,0.95,0.93
